@@ -22,14 +22,12 @@ The goal of this project is to create a pinball-like game by utilizing an electr
 
 **A robot that obstructs ball movement**: A simple robot designed to obstruct ball movement that moves back and forth across the playfield, disrupting the ball's path. Consider implementing a wheel system beneath the board, similar to flipper mechanisms, to allow solenoids to propel the robot. It will then return to its original position based on its trajectory. Additionally, we can adjust the power of the solenoids based on the voltage input of the circuit, hence controlling the EM field intensity applied to the solenoids.
 
-<br><br>
-
 ## Schedule:
 
-**3/17**: Ball Launcher - Rajeev & Jiabei
-**3/28**: Ball Flippers - Vince & Liam
-**4/5**: Hittable Pins - Rajeev & Liam
-**4/14**: UI - Jiabei & Vince
-**4/28**: Sound - Jiabei
-**5/5**: Light System - Liam & Vince
+**3/17**: Ball Launcher - Rajeev & Jiabei<br>
+**3/28**: Ball Flippers - Vince & Liam<br>
+**4/5**: Hittable Pins - Rajeev & Liam<br>
+**4/14**: UI - Jiabei & Vince<br>
+**4/28**: Sound - Jiabei<br>
+**5/5**: Light System - Liam & Vince<br>
 **5/12**: Robot - Rajeev
