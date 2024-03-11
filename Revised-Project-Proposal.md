@@ -4,23 +4,18 @@ By: Rajeev, Liam, Vince and Jiabei <br><br>
 
 ## Pinball Machine Features:
 
-**Ball Launcher** - Will be a spring-loaded mechanical system.
+**Enhanced Ball Launcher**: The ball launcher will feature a precisely calibrated spring-loaded mechanism, allowing players to adjust the launch force using a user-friendly dial or slider interface. This feature will provide players with precise control over their shots, enabling them to fine-tune their strategies and aim for specific targets on the playfield.
 
-**Ball Flippers** -  Will be operated using solenoids controlled by a transistor, a resistor, and a diode; when the player pushes the "Start" button, the EM field created by the solenoid will push the pinballs forward. 
+**Interactive Ball Flippers**: Our mechanical flippers will be equipped with high-torque solenoids controlled by a system consisting of transistors, diodes, and resistors, where the Arduino boards will act as the central control units. These solenoids will be programmed to deliver rapid and responsive flipper action, mimicking the realistic movement of traditional pinball flippers. Additionally, the flipper buttons will be designed for comfortable and ergonomic operation, ensuring smooth and intuitive gameplay for players of all skill levels.
 
-**Hittable Pins** - Pins must detect each hit so we will likely use a vibration sensor of some sort to detect. We can have a range for how many points are awarded for how hard each ball is hit as well.
+**Smart Hittable Pins**: Each pin on the playfield will be equipped with advanced vibration sensors capable of accurately detecting and measuring the force of impact from the pinball. These sensors will provide real-time feedback to the Arduino boards, allowing for dynamic scoring based on the strength and precision of each shot. Furthermore, the scoring algorithm will be customizable, allowing players to adjust the scoring criteria to suit their preferred difficulty level or gameplay style.
 
-**Start, On/Off Button** - A simple button that can start or reset the game state, along with another button/switch that turns the machine on and off.
+**User-Friendly Interface**: The game interface will feature a sleek and intuitive design, with clear and concise menu options displayed on the LCD screen. Players will navigate through the menu using tactile buttons conveniently located on the front panel of the pinball machine. Additionally, the interface will include helpful on-screen prompts and instructions to guide players through the setup process and gameplay mechanics.
 
-**Digital Display of Score** - Pins must communicate with the digital display to display the points properly. Thinking of using some sort of LCD display in order to do this. This screen may also display prompts for the current player.
+**Realistic Sound Effects**: Our sound system will be equipped with high-fidelity speakers capable of delivering immersive audio effects throughout the gameplay experience. From the satisfying clack of the ball launcher to the dynamic soundtrack that reacts to in-game events, every sound will be carefully designed to enhance the excitement and immersion of playing pinball. Players will have the option to adjust the volume level to their preference, ensuring an enjoyable gaming experience in any environment.
 
-**A Robot that obstructs ball movement** - A simple robot that will move back and forth on the field of play in order to disrupt the ball movement. Thinking of using a wheel system built in under the board in order to execute this. 
+**Dynamic Light System**: The LED light system will feature customizable lighting patterns and effects, with programmable RGB LEDs embedded throughout the playfield. These LEDs will be synchronized with gameplay events, such as flashing and changing colors when targets are hit or bonuses are activated. Additionally, the lighting effects will be fully adjustable, allowing players to customize the ambiance of their gaming experience to match their mood or preferences.
 
-**Sound System** - Will play songs based on the theme of the board, with adjustable volume based on the supplied voltage.
+**A robot that obstructs ball movement**: A simple robot designed to obstruct ball movement that moves back and forth across the playfield, disrupting the ball's path. Consider implementing a wheel system beneath the board, similar to flipper mechanisms, to allow solenoids to propel the robot. It will then return to its original position based on its trajectory. Additionally, we can adjust the power of the solenoids based on the voltage input of the circuit, hence controlling the EM field intensity applied to the solenoids.
 
-**Target Switch** - Either every 30 seconds or every time a certain obstacle is hit, the point values for various targets will switch. This will increase the necessary skill and replayability of the machine.
-
-**Light System** - LED displays to help decorate the board which lights up based on how well the user is playing. More points will mean more LEDs light up. 
-
-We will implement the design using 2-3 Arduino Rev3 boards which will communicate with each other, most likely through hardwiring.
 
