@@ -2,6 +2,10 @@ This is the revised proposal of an embedded system that modifies a cardboard pin
 
 By: Rajeev, Liam, Vince and Jiabei <br><br>
 
+## Project Overview:
+
+The goal of this project is to create a pinball-like game by utilizing an electronic embedded system. The playing field will begin with the PinBox3000, which is a cardboard pinball setup. Various sensors and peripherals will be added to the PinBox to increase the complexity and replayability of the game. Additionally, there will be a user interface that displays the menu and score of the game for the user.
+
 ## Pinball Machine Features:
 
 **Enhanced Ball Launcher**: The ball launcher will feature a precisely calibrated spring-loaded mechanism, allowing players to adjust the launch force using a user-friendly dial or slider interface. This feature will provide players with precise control over their shots, enabling them to fine-tune their strategies and aim for specific targets on the playfield.
@@ -18,4 +22,14 @@ By: Rajeev, Liam, Vince and Jiabei <br><br>
 
 **A robot that obstructs ball movement**: A simple robot designed to obstruct ball movement that moves back and forth across the playfield, disrupting the ball's path. Consider implementing a wheel system beneath the board, similar to flipper mechanisms, to allow solenoids to propel the robot. It will then return to its original position based on its trajectory. Additionally, we can adjust the power of the solenoids based on the voltage input of the circuit, hence controlling the EM field intensity applied to the solenoids.
 
+<br><br>
 
+## Schedule:
+
+**3/17**: Ball Launcher - Rajeev & Jiabei
+**3/28**: Ball Flippers - Vince & Liam
+**4/5**: Hittable Pins - Rajeev & Liam
+**4/14**: UI - Jiabei & Vince
+**4/28**: Sound - Jiabei
+**5/5**: Light System - Liam & Vince
+**5/12**: Robot - Rajeev
