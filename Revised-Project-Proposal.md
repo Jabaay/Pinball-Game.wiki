@@ -6,7 +6,7 @@ By: Rajeev, Liam, Vince and Jiabei <br><br>
 
 **Ball Launcher** - Will be a spring-loaded mechanical system.
 
-**Ball Flippers** -  Will be operated using solenoids; when the player pushes the "Start" button, the EM field created by the solenoids will push the pinballs forward.
+**Ball Flippers** -  Will be operated using solenoids controlled by a transistor, a resistor, and a diode; when the player pushes the "Start" button, the EM field created by the solenoid will push the pinballs forward. 
 
 **Hittable Pins** - Pins must detect each hit so we will likely use a vibration sensor of some sort to detect. We can have a range for how many points are awarded for how hard each ball is hit as well.
 
