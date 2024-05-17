@@ -28,22 +28,25 @@ Our project aims to enhance the cardboard game PinBox 3000 into a dynamic and in
 # Code Breakdown
 - Each file plays a crucial role in the functionality of the game, from managing game logic to controlling hardware components and updating player scores.
 
+## InitialServo
+- **Initialization:** Initializes the servo motors and sets them to their initial positions at the start of the game.
+- **Movement Control:** Controls the movement of the servo motors, allowing them to actuate the flippers to launch and interact with the pinball.
+- **Timing:** Ensures the servo motors operate within specified timing parameters to provide consistent and accurate movement of the flippers.
+
+## MotionSensorScore.ino
+- **Reading Motion Sensor Inputs:** Reads inputs from motion sensors to detect player actions or movements within the game.
+- **Scoring Logic:** Updates player's score based on the detected motion events accordingly, managed by the main game logic.
+
+## VibrationLCD
+- **Vibration Sensor Input:** Reads inputs from vibration sensors, which detect impacts or interactions with the pinball machine.
+- **Score Tracking:** Increments the player's score based on the vibration sensor inputs.
+- **Score Display on LCD:** Communicates with the LCD display to update the score in real-time.
+
 ## Final_Pinball_Sketch.ino
 - **Reading Sensor Inputs:** Reads inputs from various sensors, including the vibration and motion sensors, to detect interactions with the pinball machine.
 - **Controlling Servos:** Controls the movement of servo motors, which are responsible for operating the flippers on the pinball machine.
 - **Updating Score:** Keeps track of the player's score based on their interactions with the game, such as hitting pins.
 - **Displaying Score on LCD:** Communicates with the LCD display to update and show the current score.
-## InitialServo
-- **Initialization:** Initializes the servo motors and sets them to their initial positions at the start of the game.
-- **Movement Control:** Controls the movement of the servo motors, allowing them to actuate the flippers to launch and interact with the pinball.
-- **Timing:** Ensures the servo motors operate within specified timing parameters to provide consistent and accurate movement of the flippers.
-## MotionSensorScore.ino
-- **Reading Motion Sensor Inputs:** Reads inputs from motion sensors to detect player actions or movements within the game.
-- **Scoring Logic:** Updates player's score based on the detected motion events accordingly, managed by the main game logic.
-## VibrationLCD
-- **Vibration Sensor Input:** Reads inputs from vibration sensors, which detect impacts or interactions with the pinball machine.
-- **Score Tracking:** Increments the player's score based on the vibration sensor inputs.
-- **Score Display on LCD:** Communicates with the LCD display to update the score in real-time.
 
 # Reference
 - [https://www.youtube.com/watch?v=iZI1GjCvIiw&list=PLMvaZYhf_9LJBIwP2qLtxxerO--k9GpaH&index=8](https://www.youtube.com/watch?v=iZI1GjCvIiw&list=PLMvaZYhf_9LJBIwP2qLtxxerO--k9GpaH&index=8)
