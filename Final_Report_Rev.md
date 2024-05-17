@@ -43,7 +43,7 @@ Our project aims to enhance the cardboard game PinBox 3000 into a dynamic and in
 - **Score Display on LCD:** Communicates with the LCD display to update the score in real-time.
 
 ## Final_Pinball_Sketch.ino
-- **Reading Sensor Inputs:** Reads inputs from various sensors, including the vibration and motion sensors, to detect interactions with the pinball machine.
+- **Reading Sensor Inputs:** Reads inputs from the vibration and motion sensors, to detect interactions with the pinball machine.
 - **Controlling Servos:** Controls the movement of servo motors, which are responsible for operating the flippers on the pinball machine.
 - **Updating Score:** Keeps track of the player's score based on their interactions with the game, such as hitting pins.
 - **Displaying Score on LCD:** Communicates with the LCD display to update and show the current score.
