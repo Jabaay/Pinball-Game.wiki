@@ -821,5 +821,8 @@ Looking forward, potential enhancements such as exploring alternative materials 
 Links to Individual Project Piece’s:
 
 https://github.com/VinceCrump/FInal-Individual-Piece/wiki
+
 https://github.com/fronklp/PinballFlippers/wiki/Flipper-Report
+
 https://github.com/rangarrj19/Individual-report-Rajeev/wiki
+
